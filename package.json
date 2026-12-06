@@ -1,0 +1,17 @@
+{
+  "name": "patiphon-qa-automation",
+  "version": "1.0.0",
+  "description": "Playwright End-to-End (E2E) Automated Test Suite & QA Documentation for Patiphon Aobtom's Web Portfolio and 3 Enterprise Demo Applications.",
+  "author": "Patiphon Aobtom",
+  "license": "MIT",
+  "scripts": {
+    "test": "playwright test",
+    "test:desktop": "playwright test --project=chromium-desktop",
+    "test:mobile": "playwright test --project=mobile-chrome",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0"
+  }
+}
