@@ -6,6 +6,12 @@ End-to-End (E2E) Automated Test Suite, Test Plan, and Real Bug Reports built wit
 
 ---
 
+## Latest Test Run (38/38 Passed)
+
+![Playwright E2E HTML Report — 38/38 Passed](docs/report-preview.png)
+
+---
+
 ## Coverage Summary
 
 - **19 Automated Test Cases × 2 Viewports (Desktop + Mobile) = 38 E2E Test Runs (100% Passing)**
